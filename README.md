@@ -11,6 +11,7 @@ Developer and gaming streamer in College Station, TX. I build with **Grok**: Chr
 [![Rumble](https://img.shields.io/badge/Rumble-JpBon-85C742?logo=rumble&logoColor=white)](https://rumble.com/user/JpBon)
 [![TikTok](https://img.shields.io/badge/TikTok-@j.bongobongo-000000?logo=tiktok&logoColor=white)](https://www.tiktok.com/@j.bongobongo)
 [![Instagram](https://img.shields.io/badge/Instagram-@j.b0ng0-E4405F?logo=instagram&logoColor=white)](https://www.instagram.com/j.b0ng0/)
+[![Facebook](https://img.shields.io/badge/Facebook-JBongoGaming-1877F2?logo=facebook&logoColor=white)](https://www.facebook.com/profile.php?id=61590327794832)
 [![Discord](https://img.shields.io/badge/Discord-The%20Bongo%20Crew-5865F2?logo=discord&logoColor=white)](https://discord.gg/DU9SZ7BkeK)
 [![Tip](https://img.shields.io/badge/Tip-StreamElements-1A1A2E)](https://streamelements.com/j_bongo/tip)
 
@@ -18,14 +19,14 @@ Developer and gaming streamer in College Station, TX. I build with **Grok**: Chr
 
 ## 💼 Appian development
 
-**Senior Appian Developer** with about four years of Appian experience: Associate Appian Developer from 2022, and Senior since August 2026, building and enhancing federal case-management systems. I develop Appian process models and SAIL interfaces, built PDF-generation utilities with SAIL, XML and a PDF plug-in integration, maintain audit tracking for application changes, and debug modules for cases, subjects, reports, statistics, referrals and email-alert processes. I work in Scrum/Agile with Jira, run regression testing before production deployments, and write the user documentation. Appian Certified Associate Developer; I moved into software after five years as a humanities teacher at an international school in Seoul and an MA in Educational Technology.
+**Senior Appian Developer** with about four years of Appian experience: Associate Appian Developer from 2022, and Senior since August 2026, building and enhancing federal case-management systems. I develop Appian process models and SAIL interfaces, built PDF-generation utilities with SAIL, XML and a PDF plug-in integration, maintain audit tracking for application changes, and debug modules for cases, subjects, reports, statistics, referrals and email-alert processes. I work in Scrum/Agile with Jira, run regression testing before production deployments, and write the user documentation. Appian Certified Associate Developer; I moved into software after more than a decade teaching in international education (2010–2021), including humanities at an international school in Seoul, and an MA in Educational Technology.
 
 ---
 
 ## 🚀 Built with Grok
 
 ### [Ashwood Manor](https://github.com/JpBongiovanni/ashwood-manor): survival horror in Godot 4 *(in progress)*
-A GameCube-REmake-inspired, over-the-shoulder shooter built with **Grok Bot**: a swappable-character system, item and key puzzles, and Windows builds.
+A GameCube-REmake-inspired, over-the-shoulder shooter built with **Grok Bot**: a swappable-character system, item and key puzzles, and Windows builds. **Download:** [v0.1 for Windows](https://github.com/JpBongiovanni/ashwood-manor/releases/tag/v0.1)
 
 ![Ashwood Manor](https://raw.githubusercontent.com/JpBongiovanni/ashwood-manor/main/screenshots/v2_aiming_zombie.png)
 
@@ -48,6 +49,14 @@ A browser arcade floor with a diagonal-clear puzzle cabinet (Block Drop), and an
 
 ---
 
+## 🎬 How I use Grok to make content
+
+- **Streams become Shorts.** I stream on [YouTube](https://www.youtube.com/@JBongoGamer), [Twitch](https://www.twitch.tv/j_bongo_) and [Kick](https://kick.com/j-bongo). A Grok Bot agent cuts vertical Shorts and longer clips from the VODs for [@J.BongoShorts](https://www.youtube.com/@J.BongoShorts). Example: [Toby Fox Never Lets the Bullet Hell Get Stale](https://youtube.com/shorts/L0qT8hqmH6I). [autoClip](https://github.com/JpBongiovanni/autoClip) does the same thing locally: a faster-whisper transcript, Grok picks highlights modeled on my best Shorts, then ffmpeg crops and burns in captions.
+- **Publishing on a schedule.** My Grok Bot social-media agent posts each Short to YouTube, [Rumble (J Bongo Gaming)](https://rumble.com/c/c-7966304), [X](https://x.com/JBongoGamer), [TikTok](https://www.tiktok.com/@j.bongobongo), [Instagram](https://www.instagram.com/j.b0ng0/) and the [JBongoGaming Facebook Page](https://www.facebook.com/profile.php?id=61590327794832), and drafts comment replies for me to approve.
+- **Chapters and metadata.** [Livemark](https://github.com/JpBongiovanni/Livemark) marks chapters while I'm live, and the [J. Bongo Studio](https://j-bongo-metadata.grok.me) Metadata Generator turns captions into titles, descriptions, chapters and tags. Example replay with agent-written title and chapters: [The Ship Has Sailed | Deltarune Part 24](https://youtu.be/v_OUuO0UhOk).
+- **Building with agents.** Grok Bot agents also build with me: [Ashwood Manor](https://github.com/JpBongiovanni/ashwood-manor) ([v0.1 Windows build](https://github.com/JpBongiovanni/ashwood-manor/releases/tag/v0.1)) and the [AI Privacy Guard](https://chromewebstore.google.com/detail/ai-privacy-guard/ialkicgihifpedcgoacnlomalilolnmp) Chrome extension ([source](https://github.com/JpBongiovanni/ai-privacy-guard)).
+- **Community:** [Discord (The Bongo Crew)](https://discord.gg/DU9SZ7BkeK) · [Tip](https://streamelements.com/j_bongo/tip)
+
 ## 🛠️ Stack
 
 ![Grok](https://img.shields.io/badge/Grok-Build%20%26%20Bot-000000)
@@ -66,4 +75,4 @@ A browser arcade floor with a diagonal-clear puzzle cabinet (Block Drop), and an
 - [Employee Management System](https://github.com/JpBongiovanni/EmployeeManagerFrontEnd): Java, Spring Boot, Angular, MySQL ([back end](https://github.com/JpBongiovanni/EmployeeManager))
 - [World Deity Database](https://github.com/JpBongiovanni/WorldDeityDatabase): Python/Django, PostgreSQL
 
-I spent over ten years in international education before moving into software, trained in Python/Django at Coding Dojo (2021), and taught myself React.
+I taught in international education from 2010 to 2021 before moving into software, trained in Python/Django at Coding Dojo (2021), and taught myself React.
