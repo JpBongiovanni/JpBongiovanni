@@ -16,6 +16,10 @@ Developer and gaming streamer in College Station, TX. I build with **Grok**: Chr
 
 🌐 **Portfolio:** [jpbongiovanni.github.io](https://jpbongiovanni.github.io/)
 
+## 💼 Appian development
+
+**Senior Appian Developer** with about four years of Appian experience: Associate Appian Developer from 2022, and Senior since August 2026, building and enhancing federal case-management systems. I develop Appian process models and SAIL interfaces, built PDF-generation utilities with SAIL, XML and a PDF plug-in integration, maintain audit tracking for application changes, and debug modules for cases, subjects, reports, statistics, referrals and email-alert processes. I work in Scrum/Agile with Jira, run regression testing before production deployments, and write the user documentation. Appian Certified Associate Developer; I moved into software after five years as a humanities teacher at an international school in Seoul and an MA in Educational Technology.
+
 ---
 
 ## 🚀 Built with Grok
@@ -47,6 +51,7 @@ A browser arcade floor with a diagonal-clear puzzle cabinet (Block Drop), and an
 ## 🛠️ Stack
 
 ![Grok](https://img.shields.io/badge/Grok-Build%20%26%20Bot-000000)
+![Appian](https://img.shields.io/badge/Appian-SAIL%20%26%20Process%20Models-2322F0)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![Godot](https://img.shields.io/badge/Godot-478CBF?logo=godotengine&logoColor=white)
